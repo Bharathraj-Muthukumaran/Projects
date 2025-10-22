@@ -1,0 +1,157 @@
+.weather {
+  place-self: center;
+  padding: 40px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  transition: background-image 1s ease;
+}
+
+.weather.day {
+  background-image: linear-gradient(45deg, #f3c677, #f6dbae, #fdeed8);
+  color: #4a2b00;
+}
+
+.weather.night {
+  background-image: linear-gradient(45deg, #0b1a36, #1d2951);
+  color: #ddd;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.search-bar input {
+  height: 50px;
+  border: none;
+  outline: none;
+  border-radius: 40px;
+  padding-left: 25px;
+  color: #626262;
+  background: #ebfffc;
+  font-size: 18px;
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.search-bar input:focus {
+  box-shadow: 0 0 5px #6c63ff;
+}
+
+.search-bar button {
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+}
+
+.search-bar button img {
+  width: 50px;
+  padding: 15px;
+  border-radius: 50%;
+  background: #ebfffc;
+  transition: all 0.3s ease;
+}
+
+.search-bar button:hover img {
+  background-color: #d0fcf9;
+  transform: scale(1.05);
+}
+
+.weather-content {
+  transition: opacity 0.7s ease;
+  opacity: 1;
+  width: 100%;
+}
+
+.weather-content.fade-out {
+  opacity: 0;
+}
+
+.weather-content.fade-in {
+  opacity: 1;
+}
+
+.weather-icon-location {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.weather-icon-container {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 20px;
+  overflow: hidden;
+}
+
+.weather-icon-container img {
+  position: absolute;
+  margin-top: 30px;
+  width: 150px;
+  height: 150px;
+  top: 0;
+  left: 0;
+  opacity: 1;
+  transition: opacity 0.8s ease;
+}
+
+.weather-icon-container img.fade-out {
+  opacity: 0;
+}
+
+.weather-icon-container img.fade-in {
+  opacity: 1;
+}
+
+.temperature {
+  color: inherit;
+  font-size: 80px;
+  line-height: 1;
+  text-align: center;
+}
+
+.location {
+  color: inherit;
+  font-size: 40px;
+  text-align: center;
+}
+
+.weather-data {
+  width: 100%;
+  margin-top: 40px;
+  color: inherit;
+  display: flex;
+  justify-content: space-between;
+}
+
+.weather-data .col {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 22px;
+}
+
+.weather-data .col span {
+  display: block;
+  font-size: 16px;
+}
+
+.weather-data .col img {
+  width: 26px;
+  margin-top: 0;
+}
