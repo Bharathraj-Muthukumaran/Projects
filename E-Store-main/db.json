@@ -1,0 +1,401 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "name": "Electronics"
+    },
+    {
+      "id": "2",
+      "name": "Clothing"
+    },
+    {
+      "id": "3",
+      "name": "Books"
+    },
+    {
+      "id": "4",
+      "name": "Home Appliances"
+    },
+    {
+      "id": "5",
+      "name": "Sports"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "title": "HP Pavilion Laptop",
+      "price": 60000,
+      "categoryId": 1,
+      "stock": 5,
+      "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGhwJTIwbGFwdG9wfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "2",
+      "title": "Samsung Galaxy S23",
+      "price": 72000,
+      "categoryId": 1,
+      "stock": 0,
+      "image": "https://images.unsplash.com/photo-1681651585822-b2edab241341?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8U2Ftc3VuZyUyMEdhbGF4eSUyMFMyM3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "3",
+      "title": "Sony Wireless Headphones",
+      "price": 2500,
+      "categoryId": 1,
+      "stock": 12,
+      "image": "https://plus.unsplash.com/premium_photo-1710962439403-a35fbc684b15?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fFNvbnklMjBXaXJlbGVzcyUyMEhlYWRwaG9uZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "4",
+      "title": "JBL Bluetooth Speaker",
+      "price": 1800,
+      "categoryId": 1,
+      "stock": 7,
+      "image": "https://images.unsplash.com/photo-1608488458196-61cd3a720de8?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8SkJMJTIwQmx1ZXRvb3RoJTIwU3BlYWtlcnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "5",
+      "title": "Logitech Gaming Mouse",
+      "price": 1500,
+      "categoryId": 1,
+      "stock": 9,
+      "image": "https://images.unsplash.com/photo-1618499890638-3a0dd4b278b7?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8TG9naXRlY2glMjBHYW1pbmclMjBNb3VzZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "6",
+      "title": "Apple Watch Series 9",
+      "price": 45000,
+      "categoryId": 1,
+      "stock": 10,
+      "image": "https://images.unsplash.com/photo-1626793167849-9d7c65d0932d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8QXBwbGUlMjBXYXRjaCUyMFNlcmllcyUyMDl8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "7",
+      "title": "Men’s Casual Shirt",
+      "price": 1200,
+      "categoryId": 2,
+      "stock": 10,
+      "image": "https://media.istockphoto.com/id/1249498733/photo/indian-made-folded-mens-formal-shirts.webp?a=1&b=1&s=612x612&w=0&k=20&c=F_Qbv4iNdegvrvPwsw1rsT-DoZT7yr_5bh0JWuATUqA="
+    },
+    {
+      "id": "8",
+      "title": "Denim Jeans",
+      "price": 1800,
+      "categoryId": 2,
+      "stock": 6,
+      "image": "https://images.unsplash.com/photo-1714143136385-c449be6760f6?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fERlbmltJTIwSmVhbnN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "9",
+      "title": "Winter Jacket",
+      "price": 2500,
+      "categoryId": 2,
+      "stock": 3,
+      "image": "https://images.unsplash.com/photo-1706765779494-2705542ebe74?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8V2ludGVyJTIwSmFja2V0fGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "10",
+      "title": " T-Shirt",
+      "price": 800,
+      "categoryId": 2,
+      "stock": 15,
+      "image": "https://images.unsplash.com/photo-1696086152513-c74dc1d4b135?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fFQtU2hpcnR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "11",
+      "title": "Hoodie Sweatshirt",
+      "price": 1600,
+      "categoryId": 2,
+      "stock": 8,
+      "image": "https://images.unsplash.com/photo-1557851114-3f672a50722a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fEhvb2RpZSUyMFN3ZWF0c2hpcnR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "12",
+      "title": "Formal Pants",
+      "price": 2000,
+      "categoryId": 2,
+      "stock": 0,
+      "image": "https://images.unsplash.com/photo-1638396637969-956ca903df87?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fGZvcm1hbCUyMHBhbnRzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "13",
+      "title": "The Secret Garden",
+      "price": 700,
+      "categoryId": 3,
+      "stock": 15,
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794"
+    },
+    {
+      "id": "14",
+      "title": "The Martian",
+      "price": 500,
+      "categoryId": 3,
+      "stock": 0,
+      "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f"
+    },
+    {
+      "id": "15",
+      "title": "Gone Girl",
+      "price": 650,
+      "categoryId": 3,
+      "stock": 9,
+      "image": "https://images.unsplash.com/photo-1532012197267-da84d127e765"
+    },
+    {
+      "id": "16",
+      "title": "Atomic Habits",
+      "price": 400,
+      "categoryId": 3,
+      "stock": 13,
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794"
+    },
+    {
+      "id": "17",
+      "title": "Harry Potter",
+      "price": 350,
+      "categoryId": 3,
+      "stock": 20,
+      "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f"
+    },
+    {
+      "id": "18",
+      "title": "Learn Java Programming",
+      "price": 800,
+      "categoryId": 3,
+      "stock": 5,
+      "image": "https://images.unsplash.com/photo-1553729459-efe14ef6055d"
+    },
+    {
+      "id": "19",
+      "title": "LG Air Conditioner",
+      "price": 30000,
+      "categoryId": 4,
+      "stock": 4,
+      "image": "https://images.unsplash.com/photo-1759772238012-9d5ad59ae637?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8TEclMjBBaXIlMjBDb25kaXRpb25lcnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "20",
+      "title": "Samsung Refrigerator",
+      "price": 28000,
+      "categoryId": 4,
+      "stock": 2,
+      "image": "https://plus.unsplash.com/premium_photo-1734538271703-d41292ab8296?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fFNhbXN1bmclMjBSZWZyaWdlcmF0b3J8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "21",
+      "title": "IFB Microwave Oven",
+      "price": 8000,
+      "categoryId": 4,
+      "stock": 0,
+      "image": "https://plus.unsplash.com/premium_photo-1719452894874-3da9fa3b882c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8SUZCJTIwTWljcm93YXZlJTIwT3ZlbnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "22",
+      "title": "Bosch Washing Machine",
+      "price": 22000,
+      "categoryId": 4,
+      "stock": 5,
+      "image": "https://images.unsplash.com/photo-1662220984920-3bd1f88e846f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Qm9zY2glMjBXYXNoaW5nJTIwTWFjaGluZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "23",
+      "title": "Philips Vacuum Cleaner",
+      "price": 6500,
+      "categoryId": 4,
+      "stock": 8,
+      "image": "https://plus.unsplash.com/premium_photo-1664890289722-86bf6118c480?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8UGhpbGlwcyUyMFZhY3V1bSUyMENsZWFuZXJ8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "24",
+      "title": "Crompton Ceiling Fan",
+      "price": 2500,
+      "categoryId": 4,
+      "stock": 12,
+      "image": "https://images.unsplash.com/photo-1609519479841-5fd3b2884e17?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fENyb21wdG9uJTIwQ2VpbGluZyUyMEZhbnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "25",
+      "title": "Nivia Football",
+      "price": 1200,
+      "categoryId": 5,
+      "stock": 20,
+      "image": "https://images.unsplash.com/photo-1748681647582-77b2f4fb170a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Tml2aWElMjBGb290YmFsbHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "26",
+      "title": "Yonex Tennis Racket",
+      "price": 3500,
+      "categoryId": 5,
+      "stock": 5,
+      "image": "https://images.unsplash.com/photo-1560012057-4372e14c5085?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fFlvbmV4JTIwVGVubmlzJTIwUmFja2V0fGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "27",
+      "title": "Yoga Mat",
+      "price": 800,
+      "categoryId": 5,
+      "stock": 10,
+      "image": "https://images.unsplash.com/photo-1591291621164-2c6367723315?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8eW9nYSUyMG1hdHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "28",
+      "title": "MRF Cricket Bat",
+      "price": 2500,
+      "categoryId": 5,
+      "stock": 6,
+      "image": "https://plus.unsplash.com/premium_photo-1664304648020-9a7c78707186?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8TVJGJTIwQ3JpY2tldCUyMEJhdHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "29",
+      "title": "Nike Running Shoes",
+      "price": 4500,
+      "categoryId": 5,
+      "stock": 0,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bmlrZSUyMHJ1bm5pbmclMjBzaG9lc3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": "30",
+      "title": "Li-Ning Shuttlecock Pack",
+      "price": 400,
+      "categoryId": 5,
+      "stock": 25,
+      "image": "https://images.unsplash.com/photo-1599058917212-d750089bc07e"
+    },
+    {
+      "id": "1761233294575",
+      "title": "HP Pavilion Laptop",
+      "categoryId": 1,
+      "stock": "9",
+      "price": 60000,
+      "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGhwJTIwbGFwdG9wfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "KEERTHANA S",
+      "email": "keerthanasingaravel2003@gmail.com",
+      "role": "admin",
+      "addresses": [
+        {
+          "id": 1,
+          "address": "Jayarani Nagar, Salem"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Keerthana Singaravel",
+      "email": "keerthana@gmail.com",
+      "role": "user",
+      "addresses": [
+        {
+          "id": 1,
+          "address": "Jayarani Nagar, Salem"
+        },
+        {
+          "id": 2,
+          "address": "KSR College Road, Namakkal"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Ravi Kumar",
+      "email": "ravi@example.com",
+      "role": "user",
+      "addresses": [
+        {
+          "id": 1,
+          "address": "Main Road, Erode"
+        }
+      ]
+    },
+    {
+      "id": "50bf",
+      "email": "keerthu2003@gmail.com",
+      "uid": "Fji7zgd9l3dsN4MUJLCj2CunpNu1",
+      "addresses": [
+        {
+          "id": 1761203239720,
+          "label": "Home",
+          "address": "Salem-636010,Tamilnadu"
+        }
+      ],
+      "role": "user"
+    },
+    {
+      "id": "b8d0",
+      "email": "keerthanasingaravel2003@gmail.com",
+      "uid": "Fji7zgd9l3dsN4MUJLCj2CunpNu1",
+      "role": "user",
+      "addresses": []
+    },
+    {
+      "id": "db2e",
+      "email": "keerthanascse2022@ksrce.ac.in",
+      "uid": "tQryPkJDChbS9UlwzV8XJQuizpm1",
+      "addresses": [
+        {
+          "id": 1761284052325,
+          "label": "home",
+          "address": "salem-02."
+        }
+      ],
+      "role": "user"
+    }
+  ],
+  "orders": [
+    {
+      "id": "a421",
+      "userUid": "Fji7zgd9l3dsN4MUJLCj2CunpNu1",
+      "email": "keerthanasingaravel2003@gmail.com",
+      "items": [
+        {
+          "id": 1,
+          "title": "HP Pavilion Laptop",
+          "price": 60000,
+          "categoryId": 1,
+          "stock": 5,
+          "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGhwJTIwbGFwdG9wfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500",
+          "qty": 1
+        }
+      ],
+      "address": {
+        "id": 1,
+        "address": "Jayarani Nagar, Salem"
+      },
+      "status": {
+        "status": "Shipped"
+      },
+      "createdAt": "2025-10-23T14:24:20.461Z"
+    },
+    {
+      "id": "60d1",
+      "userUid": "tQryPkJDChbS9UlwzV8XJQuizpm1",
+      "email": "keerthanascse2022@ksrce.ac.in",
+      "items": [
+        {
+          "id": "1",
+          "title": "HP Pavilion Laptop",
+          "price": 60000,
+          "categoryId": 1,
+          "stock": 5,
+          "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGhwJTIwbGFwdG9wfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500",
+          "qty": 1
+        }
+      ],
+      "address": {
+        "id": 1761284052325,
+        "label": "home",
+        "address": "salem-02."
+      },
+      "status": "On Process",
+      "createdAt": "2025-10-24T05:34:21.746Z"
+    }
+  ],
+  "wishlist": [],
+  "cart": [],
+  "addresses": []
+}
